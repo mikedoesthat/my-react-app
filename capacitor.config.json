@@ -1,0 +1,5 @@
+{
+  "appId": "com.example.myreactapp",
+  "appName": "My React App",
+  "webDir": "dist"
+}
